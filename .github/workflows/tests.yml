@@ -21,7 +21,7 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       # composer setup = install + .env + key:generate + migrate (SQLite) + npm install + build
       - name: Setup application
